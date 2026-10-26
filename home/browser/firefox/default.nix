@@ -1,7 +1,7 @@
 {...}: {
   imports = [
     ./tridactyl.nix
-    ./styling.nix
+    ./profile.nix
   ];
   programs.firefox = {
     enable = true;
@@ -30,6 +30,17 @@
       DontCheckDefaultBrowser = true;
       HardwareAcceleration = false;
       OfferToSaveLogins = false;
+
+      SearchEngines = {
+        Default = "DuckDuckGo";
+        Remove = [
+          "Google"
+          "Bing"
+          "Amazon.com"
+          "eBay"
+          "Wikipedia (en)"
+        ];
+      };
 
       # Force install uBlock, NoScript, and Tridactyl
       ExtensionSettings = let
