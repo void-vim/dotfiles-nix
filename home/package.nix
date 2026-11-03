@@ -1,8 +1,5 @@
 {pkgs}:
 with pkgs; [
-  ttyper
-
-  # Applications
   chromium
   bemenu
   wmenu

@@ -9,7 +9,7 @@
         # }
         {
           name = "Community Folders";
-          # toolbar = true; # Set to true if you want this folder on the Bookmarks Toolbar
+          toolbar = true; # Set to true if you want this folder on the Bookmarks Toolbar
           bookmarks = [
             {
               name = "NixOS";
@@ -22,6 +22,24 @@
             {
               name = "Reddit";
               url = "https://reddit.com";
+            }
+          ];
+        }
+        {
+          name = "Download or Stream";
+          toolbar = true;
+          bookmarks = [
+            {
+              name = "Ebook";
+              url = "https://oceanofpdf.com";
+            }
+            {
+              name = "YT";
+              url = "https://dirpy.cc";
+            }
+            {
+              name = "Free Media";
+              url = "https://fmhy.net/";
             }
           ];
         }
