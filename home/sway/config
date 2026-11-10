@@ -41,10 +41,10 @@ bindsym $mod+j focus down
 bindsym $mod+k focus up
 bindsym $mod+l focus right
 
-bindsym $mod+Control+Right resize grow width 100 px
-bindsym $mod+Control+Left resize shrink width 100 px
-bindsym $mod+Control+Up resize shrink height 100 px
-bindsym $mod+Control+Down resize grow height 100 px
+bindsym $mod+Control+Right resize grow width 50 px
+bindsym $mod+Control+Left resize shrink width 50 px
+bindsym $mod+Control+Up resize shrink height 50 px
+bindsym $mod+Control+Down resize grow height 50 px
 
 bindsym $mod+1 workspace number 1
 bindsym $mod+2 workspace number 2

@@ -15,6 +15,7 @@ with pkgs; [
   reaverwps-t6x
   iw
   aircrack-ng
+  shotcut
   # xautoclick
   # localsend
 ]
