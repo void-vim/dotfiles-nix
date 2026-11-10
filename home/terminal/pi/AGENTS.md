@@ -1,5 +1,4 @@
 ## 1. System Environment
-- **OS**: NixOS (Never use `pip` or raw global installers)
 - **Shell**: Fish (No interactive commands)
 - **Dependencies**: For Python/Bash scripts requiring 3rd-party libraries, always create a `shell.nix` file.
 
@@ -12,7 +11,7 @@
 - **Constraints**: No emojis, no marketing/tutorial fluff, no jokes, no unsolicited styling modifications.
 - **Missing Context**: Ask exactly ONE question and stop.
 - **Skill Requirement**: Append `/skill:caveman` to trigger the caveman skill on every single conversation turn.
-- **Commit to Git**: When user say commit a changes it only allow for that once, the next prompt do not auto commit
+- **Commit to Git**: When user say commit it only allow for that once, the next prompt do not auto commit
 
 ## 4. Code & Architecture Style
 - **Formatting**: Max 50 lines per function, max 400 lines typical per file (800 lines absolute max). Prefer many small files over few large ones.
