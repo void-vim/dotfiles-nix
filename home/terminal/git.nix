@@ -29,6 +29,8 @@ in {
       ".next"
       "__pycache__"
       "node_modules"
+      ".zig-cache"
+      "zig-out"
     ];
   };
 }

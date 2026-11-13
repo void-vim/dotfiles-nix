@@ -3,13 +3,13 @@
     bookmarks = {
       force = true; # Optional: forces override of existing local bookmarks
       settings = [
-        # {
-        #   name = "NixOS";
-        #   url = "https://nixos.org";
-        # }
+        {
+          name = "Temp Mail";
+          url = "https://temp-mail.org/";
+        }
         {
           name = "Community Folders";
-          toolbar = true; # Set to true if you want this folder on the Bookmarks Toolbar
+          toolbar = false; # true if you want this folder on the Bookmarks Toolbar
           bookmarks = [
             {
               name = "NixOS";
@@ -34,11 +34,11 @@
               url = "https://oceanofpdf.com";
             }
             {
-              name = "YT";
+              name = "YTDL";
               url = "https://dirpy.cc";
             }
             {
-              name = "Free Media";
+              name = "FMHY";
               url = "https://fmhy.net/";
             }
           ];
