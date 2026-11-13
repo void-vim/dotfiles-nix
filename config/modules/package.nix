@@ -11,7 +11,7 @@
     (writeShellScriptBin "brightness" (builtins.readFile ../../home/script/brightness.sh))
     (writeShellScriptBin "screenshots" (builtins.readFile ../../home/script/screenshots.sh))
     (writeShellScriptBin "workspace" (builtins.readFile ../../home/script/workspace.sh))
-    (writeShellScriptBin "rm -rf" (builtins.readFile ../../home/script/remove.sh))
+    (writeShellScriptBin "rm" (builtins.readFile ../../home/script/remove.sh))
 
     # CLI Utilities
     cron
