@@ -8,6 +8,20 @@
           url = "https://temp-mail.org/";
         }
         {
+          name = "Crypto Resource";
+          toolbar = false;
+          bookmarks = [
+            {
+              name = "Chainlist Explorer";
+              url = "https://chainid.network/chains.json";
+            }
+            {
+              name = "Blockscout api";
+              url = "https://eth.blockscout.com/api/v2/addresses/0x5cddebd8a7b3bc60156550187bf5465b1c3290f5/token-transfers?type=ERC-20&filter=from";
+            }
+          ];
+        }
+        {
           name = "Community Folders";
           toolbar = false; # true if you want this folder on the Bookmarks Toolbar
           bookmarks = [

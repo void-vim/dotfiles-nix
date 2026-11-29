@@ -2,10 +2,15 @@ set $mod Mod4
 set $term kitty
 
 font pango:Fira Mono 10
-default_border pixel 0
-default_floating_border pixel 0
+default_border pixel 3
+default_floating_border pixel 3
 gaps inner 0
 gaps outer 0
+# class                 border  backgr. text    indicator child_border
+client.focused          #fbf1c7 #fbf1c7 #3c3836 #ebdbb2   #d5c4a1
+client.focused_inactive #ebdbb2 #ebdbb2 #7c6f64 #ebdbb2   #ebdbb2
+client.unfocused        #f2e5bc #f2e5bc #928374 #f2e5bc   #f2e5bc
+client.urgent           #cc241d #cc241d #fbf1c7 #cc241d   #cc241d
 floating_modifier $mod normal
 
 input * {
