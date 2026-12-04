@@ -13,7 +13,7 @@
         }
         {
           name = "Crypto";
-          toolbar = true;
+          toolbar = false;
           bookmarks = [
             {
               name = "Chainlist Explorer";

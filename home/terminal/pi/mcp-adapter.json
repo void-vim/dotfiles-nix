@@ -8,6 +8,10 @@
       "command": "lightpanda",
       "args": ["mcp"]
     },
+    "pinchtab": {
+      "command": "pinchtab",
+      "args": ["mcp"]
+    },
     "sequential-thinking": {
       "command": "npx",
       "args": [
