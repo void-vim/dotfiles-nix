@@ -15,6 +15,8 @@ with pkgs; [
   reaverwps-t6x
   iw
   aircrack-ng
+  mpv
+  kdePackages.kdenlive
   # xautoclick
   # localsend
 ]
