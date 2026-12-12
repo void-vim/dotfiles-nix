@@ -1,8 +1,5 @@
 {pkgs}:
 with pkgs; [
-  chromium
-  bemenu
-  wmenu
   obs-studio
   brave
   telegram-desktop
@@ -16,7 +13,4 @@ with pkgs; [
   iw
   aircrack-ng
   mpv
-  kdePackages.kdenlive
-  # xautoclick
-  # localsend
 ]

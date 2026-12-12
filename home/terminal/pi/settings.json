@@ -16,6 +16,7 @@
   "treeFilterMode": "default",
   "packages": [
     "npm:pi-kilocode",
+    "npm:pi-free",
     "npm:pi-diet-memory"
   ],
   "extensions": [
