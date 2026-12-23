@@ -13,4 +13,5 @@ with pkgs; [
   iw
   aircrack-ng
   mpv
+  esptool
 ]
