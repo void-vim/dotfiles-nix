@@ -25,7 +25,6 @@ seat * {
 
 for_window [app_id="pavucontrol"] floating enable
 for_window [app_id="mpv"] floating enable
-for_window [app_id="mpv"] resize set 1280 720
 for_window [title="Picture-in-Picture"] floating enable
 
 bindsym $mod+Return exec $term

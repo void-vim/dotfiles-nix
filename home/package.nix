@@ -12,6 +12,5 @@ with pkgs; [
   reaverwps-t6x
   iw
   aircrack-ng
-  mpv
   esptool
 ]

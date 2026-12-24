@@ -7,6 +7,7 @@
     ./fastfetch.nix
     ./ranger.nix
     ./notify.nix
+    ./mpv.nix
     ./pi
   ];
 }

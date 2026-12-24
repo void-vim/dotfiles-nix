@@ -31,6 +31,7 @@ in {
       "node_modules"
       ".zig-cache"
       "zig-out"
+      "zig-pkg"
     ];
   };
 }
